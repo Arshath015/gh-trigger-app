@@ -1,10 +1,12 @@
 {
   "date": "2026-12-04",
   "target": 10,
-  "done": 3,
+  "done": 5,
   "log": [
     "gradient-descent-momentum-benchmark: docs: add changelog",
     "gradient-descent-momentum-benchmark: chore: update maintenance timestamp",
+    "gradient-descent-momentum-benchmark: docs: add project note",
+    "gradient-descent-momentum-benchmark: chore: standardize .gitignore for project tooling",
     "gradient-descent-momentum-benchmark: docs: add project note"
   ]
 }
