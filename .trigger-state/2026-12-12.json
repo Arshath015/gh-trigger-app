@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-12",
+  "target": 12,
+  "done": 3,
+  "log": [
+    "aiera-imagetocad: docs: update changelog",
+    "aiera-imagetocad: chore: update maintenance timestamp",
+    "aiera-imagetocad: docs: add project note"
+  ]
+}
