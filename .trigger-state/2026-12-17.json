@@ -1,9 +1,13 @@
 {
   "date": "2026-12-17",
   "target": 6,
-  "done": 2,
+  "done": 6,
   "log": [
     "Altossa-Catalog-Agent: chore: update maintenance timestamp",
-    "Altossa-Catalog-Agent: docs: update changelog"
+    "Altossa-Catalog-Agent: docs: update changelog",
+    "Altossa-Catalog-Agent: docs: add project note",
+    "Altossa-Catalog-Agent: docs: add project note",
+    "Altossa-Catalog-Agent: docs: add project note",
+    "Altossa-Catalog-Agent: docs: add project note"
   ]
 }
